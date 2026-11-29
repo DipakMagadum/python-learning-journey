@@ -1,0 +1,47 @@
+ # Conditional statements allow a program to make decision based on conditions.
+
+ # A program doesn't always execute every instruction. Sometimes it needs to choose 
+#   what to do depending on the given situation
+
+# Python Conditional Statements
+
+# 1. if statement
+age = 20
+
+if age >= 18:
+    print("You are eligible to vote.")
+
+
+# 2. if-else statement
+marks = 75
+
+if marks >= 40:
+    print("You passed.")
+else:
+    print("You failed.")
+
+
+# 3. if-elif-else statement
+percentage = 85
+
+if percentage >= 90:
+    print("Grade A")
+elif percentage >= 75:
+    print("Grade B")
+elif percentage >= 60:
+    print("Grade C")
+else:
+    print("Grade D")
+
+
+# 4. Nested if statement
+age = 22
+has_license = True
+
+if age >= 18:
+    if has_license:
+        print("You can drive.")
+    else:
+        print("You need a driving license.")
+else:
+    print("You are not old enough to drive.")
