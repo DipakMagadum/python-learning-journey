@@ -45,3 +45,15 @@ if age >= 18:
         print("You need a driving license.")
 else:
     print("You are not old enough to drive.")
+    
+    
+    # Practice
+    #Q1. Take a number from the user and check whether it is even or odd
+    
+num = int(input("Enter a number: "))
+
+if num %2 == 0:
+    print(f"The Number {num} is an even number")  
+else:
+    print(f"The Number {num} is an odd number")
+    
