@@ -57,3 +57,23 @@ if num %2 == 0:
 else:
     print(f"The Number {num} is an odd number")
     
+# WAP program to greet you according to your current time. 
+# hints import time , then use time.strftime() function
+
+import time
+
+timestamp = time.strftime("%H")
+
+times = int(timestamp)
+
+if times >=1 and times <=11:
+    print("Good Morning")
+    
+elif times >=12 and times <=16:
+    print("Good Afternoon")
+    
+elif times >=17 and times <=20:
+    print("Good Evening")
+
+else:
+    print("Good night")
