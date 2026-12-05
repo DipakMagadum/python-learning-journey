@@ -93,5 +93,35 @@ for number in range(1, 6):
         pass  #does not skip an iteration or stop a loop
 
     print(number)
-    
+
+print("\n" + "-"*40)
 # When number becomes 3, Python executes pass. Nothing happens, and the program continues to print(number)
+
+# Nested loop
+# nested loop is a loop inside a loop konwon as nested loop
+
+# for outer_variable in outer_iterable:
+    # This is the outer loop
+
+    # for inner_variable in inner_iterable:
+        # This is the inner loop
+
+        # Code to execute
+                
+for i in range(1,3):
+    for j in range(1,4):
+        print(i,j,)
+
+# How it works:
+
+# When the outer loop starts executing, it takes the first value from its range, which is 1.
+
+# At this point, the inner loop starts executing.
+
+# The inner loop executes completely, iterating through all its values (1, 2, 3).
+
+# Once the inner loop finishes its execution, the outer loop moves to its next iteration and takes the next value, which is 2.
+
+# Again, the inner loop executes completely.
+
+# Important: Every time the outer loop runs one iteration, the inner loop executes completely.
