@@ -1,5 +1,7 @@
 # Python List Comprehensions
-
+# List comprehension is a concise way to create a new list from an iterable.
+# It allows us to apply expressions and conditions in a single line instead of
+# writing multiple lines using a traditional for loop.
 # 1. Normal way to create a list
 numbers = []
 
